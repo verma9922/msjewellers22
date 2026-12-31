@@ -20,6 +20,15 @@ html{scroll-behavior:smooth;}
 body{margin:0;font-family:'Poppins',Arial,sans-serif;background:#090909;color:#fff;line-height:1.6;}
 h1,h2,h3{font-family:'Playfair Display',serif;letter-spacing:1.2px;font-weight:800;}
 section,footer{text-align:left !important;}
+a,button{position:relative;overflow:hidden;transition:transform .18s ease,box-shadow .25s ease,filter .25s ease !important;}
+a:hover,button:hover{transform:translateY(-3px) scale(1.03);filter:brightness(1.12);box-shadow:0 12px 28px rgba(212,175,55,.45) !important;}
+a:active,button:active{transform:scale(.92) !important;filter:brightness(1.25);box-shadow:0 0 0 4px rgba(245,215,122,.35),0 0 30px rgba(212,175,55,.8) !important;}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.65);transform:scale(0);animation:rippleAnim .65s ease-out forwards;pointer-events:none;z-index:2;}
+@keyframes rippleAnim{to{transform:scale(4);opacity:0;}}
+.btn-pop{animation:btnPop .45s cubic-bezier(.34,1.8,.64,1) !important;}
+@keyframes btnPop{0%{transform:scale(.88)}55%{transform:scale(1.12)}100%{transform:scale(1)}}
+#toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,30px) scale(.9);background:linear-gradient(110deg,#D4AF37,#F5D77A);color:#090909;font-weight:700;font-size:14px;padding:12px 20px;border-radius:30px;z-index:10002;opacity:0;pointer-events:none;box-shadow:0 14px 34px rgba(212,175,55,.5);white-space:nowrap;transition:.35s cubic-bezier(.34,1.6,.64,1);}
+#toast.show{opacity:1;transform:translate(-50%,0) scale(1);}
 .announce{background:linear-gradient(90deg,#8C6A20,#D4AF37,#F5D77A,#D4AF37,#8C6A20);color:#090909;text-align:center;padding:8px 10px;font-size:13px;font-weight:700;}
 .top-bar{background:#000;text-align:center;padding:10px;border-bottom:1px solid rgba(212,175,55,.25);}
 .top-bar strong{color:var(--gold2);font-size:14px;letter-spacing:2px;text-transform:uppercase;}
@@ -36,7 +45,7 @@ nav{position:sticky;top:0;z-index:999;background:rgba(9,9,9,.96);backdrop-filter
 nav a{color:#eee;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:7px 13px;border-radius:20px;}
 nav a:hover{background:var(--gold);color:#090909;}
 section{padding:30px 22px;max-width:1200px;margin:16px auto;background:linear-gradient(180deg,#141414,#0f0f0f);border:1px solid #262626;border-top:2px solid rgba(11,61,46,.9);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.35);animation:fadeUp .6s ease both;scroll-margin-top:70px;}
-@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
 h2{font-size:32px;margin:0 0 16px;line-height:1.25;background:linear-gradient(100deg,#8C6A20,#D4AF37,#FFF0A6,#D4AF37);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 4s linear infinite;}
 .sadar{text-align:center !important;font-family:'Playfair Display',serif;font-size:36px;font-weight:800;letter-spacing:1px;margin:24px auto 8px;background:none !important;color:#F5D77A !important;-webkit-text-fill-color:#F5D77A !important;animation:none !important;}
 .sadar-line{width:80px;height:2px;margin:0 auto 20px;border-radius:2px;background:#D4AF37;}
@@ -50,10 +59,12 @@ h2{font-size:32px;margin:0 0 16px;line-height:1.25;background:linear-gradient(10
 #filterMenu button{text-align:left;padding:15px 16px;font-size:14px;text-transform:uppercase;font-weight:700;border:1px solid rgba(245,215,122,.55);border-radius:13px;color:#090909;cursor:pointer;background:linear-gradient(110deg,#B8912E,#D4AF37,#FFF0A6,#D4AF37);background-size:220% 100%;animation:btnShine 3.5s linear infinite;}
 @keyframes btnShine{0%{background-position:100% 0}100%{background-position:-120% 0}}
 .products{display:none;grid-template-columns:repeat(4,1fr);gap:12px;padding:12px;background:#121212;border:1px solid #2c2c2c;border-radius:18px;margin:16px auto;}
-.products.show{display:grid;animation:fadeUp .5s ease both;}
+.products.show{display:grid;animation:popupIn .55s cubic-bezier(.34,1.5,.64,1) both;}
+@keyframes popupIn{0%{opacity:0;transform:scale(.88) translateY(26px)}60%{opacity:1;transform:scale(1.02) translateY(-4px)}100%{opacity:1;transform:scale(1) translateY(0)}}
 @media(min-width:992px){.products{grid-template-columns:repeat(5,1fr)}}
 @media(min-width:1200px){.products{grid-template-columns:repeat(6,1fr)}}
 .products img{width:100%;height:150px;object-fit:cover;border-radius:12px;border:1px solid #2e2e2e;cursor:pointer;}
+.products img:hover{transform:scale(1.07) rotate(-1deg);border-color:var(--gold);}
 .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px;}
 .card{background:#111;border:1px solid #2a2a2a;border-radius:14px;padding:18px;}
 .card span{font-size:26px;}
@@ -65,26 +76,35 @@ summary{cursor:pointer;font-weight:600;color:var(--gold2);}
 details p{color:#bbb;font-size:14px;margin:10px 0 0;}
 .contact strong{color:var(--gold2);}
 .contact a{color:var(--gold);text-decoration:none;font-weight:600;}
-.whatsapp-btn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:13px 22px;border-radius:30px;background:#128C4A;color:#fff !important;text-decoration:none;font-weight:700;font-size:15px;border:1px solid #25D366;box-shadow:0 8px 20px rgba(18,140,74,.35);}
+.contact-card{background:linear-gradient(160deg,#161616,#0d1f18);border:1px solid rgba(212,175,55,.35);border-radius:18px;padding:22px;margin-top:16px;max-width:560px;box-shadow:0 16px 36px rgba(0,0,0,.45);}
+.contact-row{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid #262626;font-size:15px;}
+.contact-row span{color:#aaa;}
+.contact-row b{color:#fff;text-align:right;font-weight:600;}
+.whatsapp-btn{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:20px;padding:16px 22px;border-radius:16px;background:linear-gradient(110deg,#128C4A,#25D366);color:#fff !important;text-decoration:none;font-weight:700;font-size:17px;border:1px solid #25D366;box-shadow:0 14px 30px rgba(18,140,74,.45);text-align:left;}
+.whatsapp-btn .wa-icon{width:44px;height:44px;border-radius:50%;background:#fff;color:#128C4A;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;}
+.whatsapp-btn small{display:block;font-size:12px;font-weight:400;opacity:.92;margin-top:2px;}
+.call-btn{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;padding:15px 22px;border-radius:16px;background:linear-gradient(110deg,#D4AF37,#F5D77A);color:#090909 !important;text-decoration:none;font-weight:700;font-size:16px;border:1px solid rgba(245,215,122,.7);}
 footer{background:#070707;color:#999;padding:18px 20px;border-top:1px solid #262626;font-size:13px;}
-#mapSidePopup{position:fixed;right:-200px;bottom:78px;width:170px;background:#141414;border:1px solid rgba(212,175,55,.5);border-radius:10px 0 0 10px;overflow:hidden;transition:.5s;z-index:9998;}
+#mapSidePopup{position:fixed;right:-220px;bottom:78px;width:170px;background:#141414;border:1px solid rgba(212,175,55,.5);border-radius:10px 0 0 10px;overflow:hidden;transition:.6s cubic-bezier(.34,1.5,.64,1);z-index:9998;box-shadow:0 14px 34px rgba(0,0,0,.6);}
 #mapSidePopup div{color:var(--gold2);padding:5px 8px;font-size:12px;font-weight:600;}
 #mapSidePopup iframe{width:100%;height:85px;border:0;display:block;}
 #mapSidePopup button{width:100%;padding:5px;border:none;background:#222;color:#fff;font-size:11px;cursor:pointer;}
-#callBox{position:fixed;left:16px;bottom:16px;background:linear-gradient(110deg,#D4AF37,#F5D77A);padding:12px 18px;border-radius:30px;z-index:9999;font-weight:700;}
+#callBox{position:fixed;left:16px;bottom:16px;background:linear-gradient(110deg,#D4AF37,#F5D77A);padding:12px 18px;border-radius:30px;z-index:9999;font-weight:700;animation:floatBtn 2.4s ease-in-out infinite;}
 #callBox a{color:#090909;text-decoration:none;}
-#whatsappBox{position:fixed;right:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#128C4A;display:flex;align-items:center;justify-content:center;font-size:27px;text-decoration:none;z-index:9999;border:2px solid #fff3;}
+#whatsappBox{position:fixed;right:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#128C4A;display:flex;align-items:center;justify-content:center;font-size:27px;text-decoration:none;z-index:9999;border:2px solid #fff3;animation:floatBtn 2.4s ease-in-out infinite .4s;}
+@keyframes floatBtn{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 #topBtn{position:fixed;right:22px;bottom:82px;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:#111;color:var(--gold2);font-size:18px;cursor:pointer;z-index:9997;display:none;}
 #imgViewer{display:none;position:fixed;inset:0;background:rgba(0,0,0,.93);backdrop-filter:blur(8px);justify-content:center;align-items:center;z-index:10000;cursor:zoom-out;}
-#imgViewer.show{display:flex;}
-#fullImg{max-width:92%;max-height:88%;border-radius:16px;border:2px solid rgba(212,175,55,.7);animation:zoom .4s ease both;object-fit:contain;background:#111;}
-@keyframes zoom{from{opacity:0;transform:scale(.65)}to{opacity:1;transform:scale(1)}}
-#imgViewer.closing #fullImg{transition:.28s;opacity:0;transform:scale(.7);}
+#imgViewer.show{display:flex;animation:fadeIn .3s ease both;}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+#fullImg{max-width:92%;max-height:88%;border-radius:16px;border:2px solid rgba(212,175,55,.7);animation:zoomTagda .55s cubic-bezier(.34,1.7,.64,1) both;object-fit:contain;background:#111;box-shadow:0 24px 60px rgba(212,175,55,.35);}
+@keyframes zoomTagda{0%{opacity:0;transform:scale(.45) rotate(-3deg)}60%{opacity:1;transform:scale(1.06) rotate(1deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+#imgViewer.closing #fullImg{transition:.28s;opacity:0;transform:scale(.6) rotate(2deg);}
 .closeHint{position:absolute;top:18px;right:22px;color:var(--gold2);font-size:28px;}
 .tapHint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:#ddd;font-size:13px;background:rgba(0,0,0,.6);padding:7px 14px;border-radius:20px;border:1px solid rgba(212,175,55,.35);white-space:nowrap;}
-#sharePopup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:10001;justify-content:center;align-items:center;padding:20px;}
-#sharePopup.show{display:flex;}
-.share-box{background:#141414;border:1px solid rgba(212,175,55,.5);border-radius:18px;padding:24px;width:100%;max-width:340px;text-align:center;}
+#sharePopup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(6px);z-index:10001;justify-content:center;align-items:center;padding:20px;}
+#sharePopup.show{display:flex;animation:fadeIn .3s ease both;}
+.share-box{background:#141414;border:1px solid rgba(212,175,55,.5);border-radius:18px;padding:24px;width:100%;max-width:340px;text-align:center;animation:popupIn .55s cubic-bezier(.34,1.7,.64,1) both;box-shadow:0 24px 60px rgba(212,175,55,.3);}
 .share-box h3{color:var(--gold2);margin:0 0 18px;font-family:'Poppins',sans-serif;}
 .share-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
 .share-grid a,.share-grid button{padding:14px 8px;border-radius:13px;border:1px solid #2e2e2e;background:#111;color:#fff;text-decoration:none;font-weight:700;font-size:14px;cursor:pointer;font-family:'Poppins',sans-serif;}
@@ -98,7 +118,8 @@ footer{background:#070707;color:#999;padding:18px 20px;border-top:1px solid #262
   #filterMenu{gap:9px;} #filterMenu button{padding:12px 10px;font-size:12px;}
   .products{margin:12px 10px;width:calc(100% - 20px);grid-template-columns:repeat(2,1fr);}
   .products img{height:140px;}
-  #mapSidePopup{width:145px;right:-165px;} #mapSidePopup iframe{height:75px;}
+  #mapSidePopup{width:145px;right:-180px;} #mapSidePopup iframe{height:75px;}
+  .contact-card{padding:18px 16px;}
 }
 </style>
 </head>
@@ -131,7 +152,7 @@ footer{background:#070707;color:#999;padding:18px 20px;border-top:1px solid #262
 <section>
   <h2>M.S. Jewellers – Your Family Jeweller</h2>
   <h2>Welcome to M.S. Jewellers</h2>
-  <h2 class="sadar">🙏 "सादर आमंत्रण" 🙏</h2>
+  <h2 class="sadar">🙏"सादर आमंत्रण"🙏</h2>
   <div class="sadar-line"></div>
   <p style="font-size:13px;color:#bbb;letter-spacing:1px;text-transform:uppercase;">Official Business Handle: <strong style="color:#F5D77A;">M.S. Jewellers</strong></p>
   <p class="about">M.S. Jewellers is a trusted and premium jewellery store where you can find authentic gold, diamond, and silver jewellery. Our mission is to provide the best quality jewellery at the best prices.</p>
@@ -211,13 +232,18 @@ footer{background:#070707;color:#999;padding:18px 20px;border-top:1px solid #262
 
 <section class="contact" id="contact">
   <h2>Contact Us</h2>
-  <p><strong>Director:</strong> Sandeep Verma Laththas</p>
-  <p><strong>Shop Name:</strong> M.S. JEWELLERS</p>
-  <p><strong>Business Handle:</strong> M.S. Jewellers</p>
-  <p><strong>Phone:</strong> <a href="tel:9466218122">9466218122</a></p>
-  <!-- Welcome wali line ab WhatsApp message ke andar hai -->
-  <a class="whatsapp-btn" href="https://wa.me/919466218122?text=Welcome%20to%20M.S.%20Jewellers%2C%20how%20can%20we%20help%20you%3F" target="_blank">💬 WhatsApp</a>
-  <p style="font-size:14px;color:#aaa;margin-top:16px;">For any jewellery enquiry, call us anytime between 10:00AM-7:00PM</p>
+  <div class="contact-card">
+    <div class="contact-row"><span>Director</span><b>Sandeep Verma Laththas</b></div>
+    <div class="contact-row"><span>Shop Name</span><b>M.S. JEWELLERS</b></div>
+    <div class="contact-row"><span>Business Handle</span><b>M.S. Jewellers</b></div>
+    <div class="contact-row"><span>Phone</span><b><a href="tel:9466218122">9466218122</a></b></div>
+    <a class="whatsapp-btn" href="https://wa.me/919466218122?text=Welcome%20to%20M.S.%20Jewellers%2C%20how%20can%20we%20help%20you%3F" target="_blank">
+      <span class="wa-icon">💬</span>
+      <span>Chat on WhatsApp<small>Welcome to M.S. Jewellers, how can we help you?</small></span>
+    </a>
+    <a class="call-btn" href="tel:9466218122">📞 Call Now</a>
+    <p style="font-size:13px;color:#aaa;margin:16px 0 0;text-align:center;">For any jewellery enquiry, call us anytime between 10:00AM-7:00PM</p>
+  </div>
 </section>
 
 <div id="sharePopup" onclick="if(event.target===this)closeShare()">
@@ -226,13 +252,14 @@ footer{background:#070707;color:#999;padding:18px 20px;border-top:1px solid #262
     <div class="share-grid">
       <a id="shareWhatsapp" target="_blank">💬 WhatsApp</a>
       <a id="shareFacebook" target="_blank">📘 Facebook</a>
-      <button onclick="shareInstagram()">📸 Instagram</button>
+      <a href="https://www.instagram.com/" target="_blank">📸 Instagram</a>
       <button onclick="shareOther()">🔗 Other</button>
     </div>
     <button class="share-close" onclick="closeShare()">Close</button>
   </div>
 </div>
 
+<div id="toast"></div>
 <div id="imgViewer"><span class="closeHint">✕</span><img id="fullImg" src="" alt="Jewellery Design - M.S. Jewellers"><div class="tapHint">Tap anywhere to close ✕</div></div>
 <div id="callBox"><a href="tel:9466218122">📞 Call Now</a></div>
 <a id="whatsappBox" href="https://wa.me/919466218122?text=Hello%20M.S.%20Jewellers%2C%20I%20want%20information%20about%20jewellery." target="_blank">💬</a>
@@ -241,20 +268,49 @@ footer{background:#070707;color:#999;padding:18px 20px;border-top:1px solid #262
 
 <script>
 window.onload=function(){setTimeout(()=>{document.getElementById("mapSidePopup").style.right="0";},600);};
-function closeSidePopup(){document.getElementById("mapSidePopup").style.right="-200px";}
+function closeSidePopup(){document.getElementById("mapSidePopup").style.right="-220px";}
 window.onscroll=function(){document.getElementById("topBtn").style.display=window.scrollY>500?"block":"none";};
+let toastTimer;
+function showToast(msg){
+  const t=document.getElementById("toast");
+  t.textContent=msg;t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>t.classList.remove("show"),1800);
+}
+document.addEventListener("click",function(e){
+  const el=e.target.closest("a,button");
+  if(!el) return;
+  el.classList.remove("btn-pop");void el.offsetWidth;el.classList.add("btn-pop");
+  const rect=el.getBoundingClientRect();
+  const size=Math.max(rect.width,rect.height);
+  const ripple=document.createElement("span");
+  ripple.className="ripple";
+  ripple.style.width=ripple.style.height=size+"px";
+  ripple.style.left=(e.clientX-rect.left-size/2)+"px";
+  ripple.style.top=(e.clientY-rect.top-size/2)+"px";
+  el.appendChild(ripple);
+  setTimeout(()=>ripple.remove(),700);
+  const text=(el.innerText||"").trim();
+  if(text.includes("Instagram")) showToast("📸 Instagram khul raha hai...");
+  else if(text.includes("WhatsApp")) showToast("💬 WhatsApp khul raha hai...");
+  else if(text.includes("Call")) showToast("📞 Call lag rahi hai...");
+  else if(text.includes("Location")||text.includes("Maps")) showToast("📍 Location khul rahi hai...");
+  else if(text.includes("Share")) showToast("🔗 Share option khul raha hai...");
+  else if(text.includes("Rate")) showToast("💰 Today's Rate...");
+  else if(text) showToast("✨ "+text.split("\n")[0]);
+});
 function openShare(){
   const url=encodeURIComponent(window.location.href);
   const text=encodeURIComponent("M.S. Jewellers - Gold, Diamond & Silver Jewellery");
   document.getElementById("shareWhatsapp").href="https://wa.me/?text="+text+"%20"+url;
   document.getElementById("shareFacebook").href="https://www.facebook.com/sharer/sharer.php?u="+url;
-  document.getElementById("sharePopup").classList.add("show");
+  const p=document.getElementById("sharePopup");
+  p.classList.remove("show");void p.offsetWidth;p.classList.add("show");
 }
 function closeShare(){document.getElementById("sharePopup").classList.remove("show");}
-function shareInstagram(){navigator.clipboard.writeText(window.location.href);alert("Website link copied! Instagram par paste karke share kar do.");window.open("https://www.instagram.com/","_blank");}
 function shareOther(){
   if(navigator.share){navigator.share({title:"M.S. Jewellers",text:"M.S. Jewellers - Gold, Diamond & Silver Jewellery",url:window.location.href});}
-  else{navigator.clipboard.writeText(window.location.href);alert("Website link copied!");}
+  else{navigator.clipboard.writeText(window.location.href);showToast("🔗 Link copied!");}
 }
 const productsData={
   "gents-ring":["images/jewel12.jpg","images/gr1.jpg","images/gr2.jpg","images/gr26.jpg","images/gr27.jpg","images/gr28.jpg","images/gr29.jpg","images/gr3.jpg","images/gr4.jpg","images/gr5.jpg","images/gr6.jpg","images/gr7.jpg","images/gr12.jpg","images/gr11.jpg","images/gr10.jpg","images/gr9.jpg","images/gr8.jpg","images/gr13.jpg","images/gr14.jpg","images/gr15.jpg","images/gr16.jpg","images/gr17.jpg","images/gr18.jpg","images/gr19.jpg","images/gr20.jpg","images/gr21.jpg","images/gr22.jpg","images/gr23.jpg","images/gr24.jpg","images/gr25.jpg","images/gr30.jpg","images/gr31.jpg","images/gr32.jpg","images/gr33.jpg","images/gr34.jpg"],
@@ -271,14 +327,20 @@ const productsContainer=document.querySelector('.products');
 const viewer=document.getElementById("imgViewer");
 const fullImg=document.getElementById("fullImg");
 function showCategory(cat){
-  productsContainer.innerHTML='';productsContainer.classList.add('show');
+  productsContainer.innerHTML='';
+  productsContainer.classList.remove('show');void productsContainer.offsetWidth;
+  productsContainer.classList.add('show');
   productsData[cat].forEach((src,i)=>{
     const img=document.createElement('img');img.src=src;img.loading="lazy";img.alt=cat+" - M.S. Jewellers";
-    img.style.animation=`fadeUp .5s ${i*0.03}s ease both`;
-    img.onclick=function(){fullImg.src=this.src;viewer.classList.remove('closing');viewer.classList.add('show');};
+    img.style.animation=`popupIn .55s ${i*0.05}s cubic-bezier(.34,1.6,.64,1) both`;
+    img.onclick=function(){
+      fullImg.src=this.src;
+      viewer.classList.remove('closing','show');void viewer.offsetWidth;
+      viewer.classList.add('show');
+    };
     productsContainer.appendChild(img);
   });
-  productsContainer.scrollIntoView({behavior:'smooth',block:'nearest'});
+  setTimeout(()=>productsContainer.scrollIntoView({behavior:'smooth',block:'nearest'}),150);
 }
 viewer.onclick=function(){viewer.classList.add('closing');setTimeout(()=>viewer.classList.remove('show','closing'),280);};
 </script>
