@@ -4,402 +4,153 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>M.S. Jewellers - Thanesar | Gold, Diamond & Silver Jewellery</title>
+<meta name="description" content="M.S. Jewellers Thanesar - 100% Hallmarked Gold, Diamond & Silver Jewellery.">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#D4AF37">
+<meta name="theme-color" content="#090909">
 <meta name="google-site-verification" content="Zgz_tCwIN8ebthwj6M8hb6dxmxGbfOO1Qxk-nH5rJNU" />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "M.S. Jewellers",
-  "url": "https://verma9922.github.io/msjewellers22/",
-  "logo": "https://verma9922.github.io/msjewellers22/logo.png"
-}
+{"@context":"https://schema.org","@type":"JewelryStore","name":"M.S. Jewellers","url":"https://verma9922.github.io/msjewellers22/","logo":"https://verma9922.github.io/msjewellers22/logo.png","telephone":"+919466218122","geo":{"@type":"GeoCoordinates","latitude":30.000972,"longitude":76.730472}}
 </script>
-
 <style>
-*{ -webkit-tap-highlight-color:transparent; }
-body{
-  margin:0;
-  font-family:'Poppins', Arial, sans-serif;
-  background:#090909;
-  color:#ffffff;
-  line-height:1.6;
-}
-
-/* ===== PREMIUM TEXT - SARA ===== */
-h1,h2,h3{
-  font-family:'Playfair Display', serif;
-  letter-spacing:1.5px;
-  font-weight:800;
-}
-p, strong, a, button{
-  font-family:'Poppins', sans-serif;
-  letter-spacing:0.4px;
-}
-
-/* ===== SAB LEFT - SIRF HEADER CENTRE ===== */
-section, .about, .services, .why, .contact, footer, h2, h3, section p{
-  text-align:left !important;
-}
-
-/* ===== HEADER - CENTRE - PREMIUM ===== */
-header{
-  background:radial-gradient(circle at 50% 0%, #2A2105 0%, #090909 65%);
-  padding:35px 20px 32px;
-  text-align:center !important;
-  color:#D4AF37;
-  border-bottom:1px solid rgba(212,175,55,.45);
-  box-shadow:0 10px 35px rgba(0,0,0,.5);
-}
-header h1{
-  margin:0;
-  font-size:46px;
-  letter-spacing:4px;
-  font-weight:900;
-  text-align:center !important;
-  background:linear-gradient(100deg,#8C6A20 0%,#D4AF37 25%,#FFF8C5 50%,#D4AF37 75%,#8C6A20 100%);
-  background-size:220% auto;
-  -webkit-background-clip:text;
-  background-clip:text;
-  -webkit-text-fill-color:transparent;
-  animation:goldTextShine 4s linear infinite;
-  filter:drop-shadow(0 3px 12px rgba(212,175,55,.45));
-}
-header p{
-  font-size:15px;
-  color:#E8D9A0;
-  margin:10px 0 0;
-  text-align:center !important;
-  letter-spacing:3px;
-  text-transform:uppercase;
-  font-weight:500;
-}
-
-/* ===== DIRECTOR BAR - CENTRE - PREMIUM ===== */
-.top-bar{
-  background:#000;
-  text-align:center !important;
-  padding:12px 20px;
-  border-bottom:1px solid rgba(212,175,55,.25);
-}
-.top-bar strong{
-  color:#F5D77A;
-  font-size:15px;
-  text-align:center !important;
-  letter-spacing:2px;
-  text-transform:uppercase;
-  font-weight:600;
-  text-shadow:0 0 12px rgba(212,175,55,.6);
-}
-
-/* ===== SECTIONS ===== */
-section{
-  padding:32px 22px;
-  max-width:1200px;
-  margin:18px auto;
-  background:linear-gradient(180deg,#151515,#101010);
-  border:1px solid #2A2A2A;
-  border-radius:20px;
-  box-shadow:0 10px 30px rgba(0,0,0,.35);
-  box-sizing:border-box;
-  animation:fadeUp .6s ease both;
-}
-@keyframes fadeUp{
-  from{opacity:0; transform:translateY(14px);}
-  to{opacity:1; transform:translateY(0);}
-}
-h2{
-  text-align:left;
-  margin-bottom:18px;
-  font-size:33px;
-  line-height:1.25;
-  background:linear-gradient(100deg,#8C6A20 0%,#D4AF37 30%,#FFF0A6 50%,#D4AF37 70%,#8C6A20 100%);
-  background-size:220% auto;
-  -webkit-background-clip:text;
-  background-clip:text;
-  -webkit-text-fill-color:transparent;
-  letter-spacing:1px;
-  animation:goldTextShine 4s linear infinite;
-}
-@keyframes goldTextShine{
-  0%{background-position:220% center;}
-  100%{background-position:-220% center;}
-}
-.about, .services, .why{
-  text-align:left;
-  line-height:1.9;
-  font-size:17px;
-  color:#EDEDED;
-  font-weight:300;
-}
-.about strong, .services strong{ color:#F5D77A; }
-
-/* ===== FILTER BUTTONS - LEFT SIDE - PREMIUM ===== */
-#filterMenu{
-  display:flex;
-  flex-direction:column;
-  align-items:flex-start;
-  justify-content:flex-start;
-  gap:12px;
-  width:100%;
-  max-width:290px;
-  margin:20px 0 20px 0;
-}
-#filterMenu button{
-  position:relative;
-  overflow:hidden;
-  width:100%;
-  text-align:left;
-  padding:15px 20px;
-  font-size:15px;
-  letter-spacing:1px;
-  text-transform:uppercase;
-  font-weight:700;
-  border:1px solid rgba(245,215,122,.65);
-  border-radius:14px;
-  background:linear-gradient(110deg,#8C6A20 0%,#D4AF37 28%,#FFF0A6 48%,#D4AF37 68%,#8C6A20 100%);
-  background-size:220% 100%;
-  color:#090909;
-  cursor:pointer;
-  box-shadow:0 4px 16px rgba(212,175,55,.22), inset 0 1px 0 rgba(255,255,255,.25);
-  animation:goldShine 3.2s linear infinite;
-  transition:.3s;
-}
-#filterMenu button:hover{
-  background-position:100% 0;
-  box-shadow:0 8px 24px rgba(212,175,55,.5);
-  transform:translateX(4px) scale(1.02);
-}
-#filterMenu button:active{ transform:scale(.97); }
-@keyframes goldShine{
-  0%{background-position:100% 0;}
-  100%{background-position:-120% 0;}
-}
-
-/* ===== PRODUCTS GRID - HIDDEN TILL CLICK ===== */
-.products{
-  display:none;
-  grid-template-columns: repeat(4, 1fr);
-  gap:12px;
-  padding:12px;
-  background:#141414;
-  border:1px solid #333;
-  border-radius:18px;
-  margin:18px auto;
-  box-sizing:border-box;
-}
-.products.show{
-  display:grid;
-  animation:fadeUp .5s ease both;
-}
-@media (min-width: 992px){ .products{ grid-template-columns: repeat(5, 1fr); } }
-@media (min-width: 1200px){ .products{ grid-template-columns: repeat(6, 1fr); } }
-.products img{
-  width:100%;
-  height:150px;
-  object-fit:cover;
-  border-radius:12px;
-  border:1px solid #2E2E2E;
-  background:#1C1C1C;
-  transition:.35s;
-  cursor:pointer;
-}
-.products img:hover{
-  transform:scale(1.06) translateY(-2px);
-  box-shadow:0 12px 28px rgba(212,175,55,.45);
-  border-color:#D4AF37;
-}
-
-/* ===== CONTACT & FOOTER - PREMIUM ===== */
-.contact{
-  background:#141414 !important;
-  text-align:left;
-  border-top:1px solid #333;
-  border-bottom:1px solid #333;
-  border-radius:18px;
-}
-.contact p{ font-size:16px; color:#EDEDED; }
-.contact strong{ color:#F5D77A; letter-spacing:.5px; }
-.contact a{ color:#D4AF37; text-decoration:none; font-weight:600; }
-footer{
-  background:#090909 !important;
-  color:#A3A3A3 !important;
-  text-align:left;
-  padding:18px 20px;
-  border-top:1px solid #333;
-  font-size:13px;
-  letter-spacing:.5px;
-}
-
-/* ===== MAP POPUP ===== */
-#mapSidePopup{
-  position:fixed;
-  right:-280px;
-  bottom:20px;
-  width:260px;
-  background:#1C1C1C;
-  box-shadow:0 12px 35px rgba(0,0,0,.55);
-  border:1px solid rgba(212,175,55,.45);
-  border-radius:10px 0 0 10px;
-  overflow:hidden;
-  transition:0.5s;
-  z-index:9999;
-}
-#mapSidePopup > div:first-child{
-  background:#1C1C1C;
-  color:#D4AF37;
-  padding:8px;
-  font-size:14px;
-  text-align:left;
-  font-weight:600;
-  letter-spacing:.5px;
-}
-#mapSidePopup button{
-  width:100%;
-  padding:8px;
-  border:none;
-  background:#252525;
-  color:white;
-  font-size:12px;
-  cursor:pointer;
-}
-
-/* ===== CALL BUTTON ===== */
-#callBox{
-  position:fixed;
-  left:20px;
-  bottom:20px;
-  background:linear-gradient(110deg,#D4AF37,#F5D77A);
-  color:#090909;
-  padding:12px 18px;
-  border-radius:30px;
-  box-shadow:0 8px 22px rgba(212,175,55,.4);
-  z-index:9999;
-  font-size:14px;
-  font-weight:700;
-}
-#callBox a{ color:#090909; text-decoration:none; font-weight:700; letter-spacing:.5px; }
-
-/* ===== IMAGE VIEWER - BADIYA ANIMATION ===== */
-#imgViewer{
-  display:none;
-  position:fixed;
-  top:0; left:0;
-  width:100%; height:100%;
-  background:rgba(0,0,0,.92);
-  backdrop-filter:blur(8px);
-  justify-content:center;
-  align-items:center;
-  z-index:10000;
-  cursor:zoom-out;
-  animation:viewerFade .35s ease both;
-}
-#imgViewer.show{ display:flex; }
-@keyframes viewerFade{
-  from{opacity:0;}
-  to{opacity:1;}
-}
-#fullImg{
-  max-width:92%;
-  max-height:88%;
-  border-radius:16px;
-  border:2px solid rgba(212,175,55,.7);
-  box-shadow:0 0 0 1px rgba(255,255,255,.1), 0 25px 70px rgba(212,175,55,.35), 0 25px 70px rgba(0,0,0,.8);
-  animation:imgZoom .45s cubic-bezier(.2,.9,.3,1.2) both;
-  object-fit:contain;
-  background:#111;
-}
-@keyframes imgZoom{
-  0%{ opacity:0; transform:scale(.6) translateY(20px); }
-  100%{ opacity:1; transform:scale(1) translateY(0); }
-}
-#imgViewer.closing #fullImg{
-  animation:imgClose .3s ease both;
-}
-@keyframes imgClose{
-  to{ opacity:0; transform:scale(.7) translateY(15px); }
-}
-.closeHint{
-  position:absolute;
-  top:18px;
-  right:22px;
-  color:#F5D77A;
-  font-size:28px;
-  font-weight:300;
-  line-height:1;
-}
-.tapHint{
-  position:absolute;
-  bottom:22px;
-  left:50%;
-  transform:translateX(-50%);
-  color:#CFCFCF;
-  font-size:13px;
-  letter-spacing:1px;
-  background:rgba(0,0,0,.55);
-  padding:7px 14px;
-  border-radius:20px;
-  border:1px solid rgba(212,175,55,.35);
-  white-space:nowrap;
-}
-
-@media(max-width:600px){
-  header{ padding:26px 14px; }
-  header h1{ font-size:32px; letter-spacing:2px; }
-  header p{ font-size:12px; letter-spacing:2px; }
-  h2{ font-size:27px; }
-  section{ margin:12px 10px; padding:24px 15px; border-radius:15px; }
-  #filterMenu{ max-width:250px; }
-  #filterMenu button{ padding:12px 15px; font-size:13px; }
-  .products{ margin:12px 10px; width:calc(100% - 20px); }
-  .products{ grid-template-columns: repeat(2, 1fr); }
-  .products img{ height:140px; }
+:root{--gold:#D4AF37;--gold2:#F5D77A;--emerald:#0B3D2E;}
+*{ -webkit-tap-highlight-color:transparent; box-sizing:border-box; }
+html{scroll-behavior:smooth;}
+body{margin:0;font-family:'Poppins',Arial,sans-serif;background:#090909;color:#fff;line-height:1.6;}
+h1,h2,h3{font-family:'Playfair Display',serif;letter-spacing:1.2px;font-weight:800;}
+section,footer{text-align:left !important;}
+.announce{background:linear-gradient(90deg,#8C6A20,#D4AF37,#F5D77A,#D4AF37,#8C6A20);color:#090909;text-align:center;padding:8px 10px;font-size:13px;font-weight:700;}
+.top-bar{background:#000;text-align:center;padding:10px;border-bottom:1px solid rgba(212,175,55,.25);}
+.top-bar strong{color:var(--gold2);font-size:14px;letter-spacing:2px;text-transform:uppercase;}
+header{background:radial-gradient(circle at 50% 0%, #1a1a12 0%, #090909 65%);padding:34px 20px 26px;text-align:center;border-bottom:1px solid rgba(212,175,55,.45);}
+header h1{margin:0;font-size:46px;letter-spacing:4px;font-weight:900;background:linear-gradient(100deg,#8C6A20,#D4AF37,#FFF8C5,#D4AF37,#8C6A20);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 4s linear infinite;}
+header p{font-size:14px;color:#E8D9A0;margin:10px 0 0;letter-spacing:3px;text-transform:uppercase;}
+@keyframes shine{0%{background-position:220% center}100%{background-position:-220% center}}
+.top-buttons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px;}
+.top-buttons a,.top-buttons button{text-decoration:none;padding:11px 18px;border-radius:30px;font-weight:700;font-size:14px;border:1px solid rgba(212,175,55,.6);color:#090909;background:linear-gradient(110deg,#D4AF37,#F5D77A);cursor:pointer;font-family:'Poppins',sans-serif;}
+.top-buttons a:nth-child(2){background:#111;color:#fff;border-color:#1f4d3a;}
+.top-buttons a:nth-child(3){background:#111;color:var(--gold2);}
+.top-buttons button{background:#111;color:#fff;border-color:#333;}
+nav{position:sticky;top:0;z-index:999;background:rgba(9,9,9,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(212,175,55,.35);display:flex;justify-content:center;gap:6px;padding:10px 6px;flex-wrap:wrap;}
+nav a{color:#eee;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:7px 13px;border-radius:20px;}
+nav a:hover{background:var(--gold);color:#090909;}
+section{padding:30px 22px;max-width:1200px;margin:16px auto;background:linear-gradient(180deg,#141414,#0f0f0f);border:1px solid #262626;border-top:2px solid rgba(11,61,46,.9);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.35);animation:fadeUp .6s ease both;scroll-margin-top:70px;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h2{font-size:32px;margin:0 0 16px;line-height:1.25;background:linear-gradient(100deg,#8C6A20,#D4AF37,#FFF0A6,#D4AF37);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 4s linear infinite;}
+.sadar{text-align:center !important;font-family:'Playfair Display',serif;font-size:36px;font-weight:800;letter-spacing:1px;margin:24px auto 8px;background:none !important;color:#F5D77A !important;-webkit-text-fill-color:#F5D77A !important;animation:none !important;}
+.sadar-line{width:80px;height:2px;margin:0 auto 20px;border-radius:2px;background:#D4AF37;}
+.about{line-height:1.9;font-size:16px;color:#EDEDED;font-weight:300;}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px;}
+.trust-card{background:#111;border:1px solid #2a2a2a;border-bottom:3px solid var(--emerald);border-radius:14px;padding:16px 10px;text-align:center;}
+.trust-card span{font-size:24px;display:block;}
+.trust-card b{color:var(--gold2);font-size:13px;display:block;margin-top:6px;}
+.trust-card small{color:#aaa;font-size:11px;}
+#filterMenu{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px;margin:20px 0;}
+#filterMenu button{text-align:left;padding:15px 16px;font-size:14px;text-transform:uppercase;font-weight:700;border:1px solid rgba(245,215,122,.55);border-radius:13px;color:#090909;cursor:pointer;background:linear-gradient(110deg,#B8912E,#D4AF37,#FFF0A6,#D4AF37);background-size:220% 100%;animation:btnShine 3.5s linear infinite;}
+@keyframes btnShine{0%{background-position:100% 0}100%{background-position:-120% 0}}
+.products{display:none;grid-template-columns:repeat(4,1fr);gap:12px;padding:12px;background:#121212;border:1px solid #2c2c2c;border-radius:18px;margin:16px auto;}
+.products.show{display:grid;animation:fadeUp .5s ease both;}
+@media(min-width:992px){.products{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:1200px){.products{grid-template-columns:repeat(6,1fr)}}
+.products img{width:100%;height:150px;object-fit:cover;border-radius:12px;border:1px solid #2e2e2e;cursor:pointer;}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px;}
+.card{background:#111;border:1px solid #2a2a2a;border-radius:14px;padding:18px;}
+.card span{font-size:26px;}
+.card h3{color:var(--gold2);margin:8px 0 6px;font-size:18px;font-family:'Poppins',sans-serif;}
+.card p{color:#bbb;font-size:14px;margin:0;line-height:1.7;}
+.stars{color:var(--gold);letter-spacing:2px;}
+details{background:#111;border:1px solid #2a2a2a;border-radius:12px;padding:14px 16px;margin-top:10px;}
+summary{cursor:pointer;font-weight:600;color:var(--gold2);}
+details p{color:#bbb;font-size:14px;margin:10px 0 0;}
+.contact strong{color:var(--gold2);}
+.contact a{color:var(--gold);text-decoration:none;font-weight:600;}
+.whatsapp-btn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:13px 22px;border-radius:30px;background:#128C4A;color:#fff !important;text-decoration:none;font-weight:700;font-size:15px;border:1px solid #25D366;box-shadow:0 8px 20px rgba(18,140,74,.35);}
+footer{background:#070707;color:#999;padding:18px 20px;border-top:1px solid #262626;font-size:13px;}
+#mapSidePopup{position:fixed;right:-200px;bottom:78px;width:170px;background:#141414;border:1px solid rgba(212,175,55,.5);border-radius:10px 0 0 10px;overflow:hidden;transition:.5s;z-index:9998;}
+#mapSidePopup div{color:var(--gold2);padding:5px 8px;font-size:12px;font-weight:600;}
+#mapSidePopup iframe{width:100%;height:85px;border:0;display:block;}
+#mapSidePopup button{width:100%;padding:5px;border:none;background:#222;color:#fff;font-size:11px;cursor:pointer;}
+#callBox{position:fixed;left:16px;bottom:16px;background:linear-gradient(110deg,#D4AF37,#F5D77A);padding:12px 18px;border-radius:30px;z-index:9999;font-weight:700;}
+#callBox a{color:#090909;text-decoration:none;}
+#whatsappBox{position:fixed;right:16px;bottom:16px;width:54px;height:54px;border-radius:50%;background:#128C4A;display:flex;align-items:center;justify-content:center;font-size:27px;text-decoration:none;z-index:9999;border:2px solid #fff3;}
+#topBtn{position:fixed;right:22px;bottom:82px;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:#111;color:var(--gold2);font-size:18px;cursor:pointer;z-index:9997;display:none;}
+#imgViewer{display:none;position:fixed;inset:0;background:rgba(0,0,0,.93);backdrop-filter:blur(8px);justify-content:center;align-items:center;z-index:10000;cursor:zoom-out;}
+#imgViewer.show{display:flex;}
+#fullImg{max-width:92%;max-height:88%;border-radius:16px;border:2px solid rgba(212,175,55,.7);animation:zoom .4s ease both;object-fit:contain;background:#111;}
+@keyframes zoom{from{opacity:0;transform:scale(.65)}to{opacity:1;transform:scale(1)}}
+#imgViewer.closing #fullImg{transition:.28s;opacity:0;transform:scale(.7);}
+.closeHint{position:absolute;top:18px;right:22px;color:var(--gold2);font-size:28px;}
+.tapHint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:#ddd;font-size:13px;background:rgba(0,0,0,.6);padding:7px 14px;border-radius:20px;border:1px solid rgba(212,175,55,.35);white-space:nowrap;}
+#sharePopup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:10001;justify-content:center;align-items:center;padding:20px;}
+#sharePopup.show{display:flex;}
+.share-box{background:#141414;border:1px solid rgba(212,175,55,.5);border-radius:18px;padding:24px;width:100%;max-width:340px;text-align:center;}
+.share-box h3{color:var(--gold2);margin:0 0 18px;font-family:'Poppins',sans-serif;}
+.share-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.share-grid a,.share-grid button{padding:14px 8px;border-radius:13px;border:1px solid #2e2e2e;background:#111;color:#fff;text-decoration:none;font-weight:700;font-size:14px;cursor:pointer;font-family:'Poppins',sans-serif;}
+.share-close{margin-top:16px;width:100%;padding:11px;border:none;border-radius:10px;background:#222;color:#fff;cursor:pointer;font-weight:600;}
+@media(max-width:700px){
+  header h1{font-size:32px;letter-spacing:2px;} header p{font-size:11px;letter-spacing:2px;}
+  h2{font-size:26px;} .sadar{font-size:30px;}
+  section{margin:12px 10px;padding:24px 15px;}
+  .trust-grid{grid-template-columns:repeat(2,1fr);}
+  .card-grid{grid-template-columns:1fr;}
+  #filterMenu{gap:9px;} #filterMenu button{padding:12px 10px;font-size:12px;}
+  .products{margin:12px 10px;width:calc(100% - 20px);grid-template-columns:repeat(2,1fr);}
+  .products img{height:140px;}
+  #mapSidePopup{width:145px;right:-165px;} #mapSidePopup iframe{height:75px;}
 }
 </style>
 </head>
 <body>
 
-<!-- Director Info - CENTRE -->
-<div class="top-bar">
-  <strong>Director: Sandeep Verma Laththas</strong>
-</div>
+<div class="announce">✨ 100% Hallmarked Gold Jewellery Available ✨</div>
+<div class="top-bar"><strong>Director: Sandeep Verma Laththas</strong></div>
 
-<!-- Header - CENTRE -->
-<header>
+<header id="home">
   <h1>M.S. JEWELLERS</h1>
   <p>Pure Gold • Diamond • Silver Jewellery</p>
+  <div class="top-buttons">
+    <a href="tel:9466218122">📞 Call Now</a>
+    <a href="https://wa.me/919466218122?text=Hello%20M.S.%20Jewellers%2C%20I%20want%20information%20about%20jewellery." target="_blank">💬 WhatsApp</a>
+    <a href="https://www.google.com/maps?q=30.000972,76.730472" target="_blank">📍 Location</a>
+    <button onclick="openShare()">🔗 Share Website</button>
+  </div>
 </header>
 
-<!-- SMALL SIDE MAP -->
+<nav>
+  <a href="#home">Home</a><a href="#ourCollection">Collection</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+</nav>
+
 <div id="mapSidePopup">
-  <div>📍 visit us</div>
-  <iframe src="https://maps.google.com/maps?q=30.000972,76.730472&z=15&output=embed" width="100%" height="150" style="border:0;"></iframe>
+  <div>📍 Visit Us</div>
+  <iframe src="https://maps.google.com/maps?q=30.000972,76.730472&z=15&output=embed"></iframe>
   <button onclick="closeSidePopup()">Close</button>
 </div>
 
 <section>
   <h2>M.S. Jewellers – Your Family Jeweller</h2>
   <h2>Welcome to M.S. Jewellers</h2>
-  <h2>🙏 "सादर आमंत्रण" 🙏</h2>
-  <p style="margin-top:6px; font-size:14px; color:#C9C9C9; letter-spacing:1px; text-transform:uppercase;">
-    Official Business Handle: <strong style="color:#F5D77A;">M.S. Jewellers</strong>
-  </p>
-  <p class="about">
-    M.S. Jewellers is a trusted and premium jewellery store where you can find authentic gold, diamond, and silver jewellery.
-    Our mission is to provide the best quality jewellery at the best prices.
-  </p>
+  <h2 class="sadar">🙏 "सादर आमंत्रण" 🙏</h2>
+  <div class="sadar-line"></div>
+  <p style="font-size:13px;color:#bbb;letter-spacing:1px;text-transform:uppercase;">Official Business Handle: <strong style="color:#F5D77A;">M.S. Jewellers</strong></p>
+  <p class="about">M.S. Jewellers is a trusted and premium jewellery store where you can find authentic gold, diamond, and silver jewellery. Our mission is to provide the best quality jewellery at the best prices.</p>
+  <div class="top-buttons" style="justify-content:flex-start;">
+    <a href="https://wa.me/919466218122?text=Hello%20M.S.%20Jewellers%2C%20please%20tell%20me%20today%27s%20rate%20separately%3A%0A1.%20Gold%20Rate%0A2.%20Silver%20Rate" target="_blank">💰 Today's Rate</a>
+    <a href="#ourCollection">💎 View Collection</a>
+  </div>
+  <div class="trust-grid">
+    <div class="trust-card"><span>✅</span><b>100% Hallmarked</b><small>Pure Gold Guarantee</small></div>
+    <div class="trust-card"><span>💎</span><b>Premium Designs</b><small>Latest Collection</small></div>
+    <div class="trust-card"><span>🤝</span><b>Trusted Shop</b><small>Hundreds of Customers</small></div>
+    <div class="trust-card"><span>💰</span><b>Best Price</b><small>Honest Dealing</small></div>
+  </div>
 </section>
 
 <section id="ourCollection">
   <h2>Our Collection</h2>
-  <p style="color:#ffffff; font-size:17px; font-weight:600; letter-spacing:.5px;">
-    Click below to view designs 👇
-  </p>
-  <p style="color:#C9C9C9;">डिज़ाइन देखने के लिए नीचे क्लिक करें 👇</p>
+  <p style="font-weight:600;">Click below to view designs 👇</p>
+  <p style="color:#bbb;">डिज़ाइन देखने के लिए नीचे क्लिक करें 👇</p>
   <div id="filterMenu">
     <button onclick="showCategory('gents-ring')">Gents Rings</button>
     <button onclick="showCategory('ladies-ring')">Ladies Rings</button>
@@ -409,132 +160,127 @@ footer{
     <button onclick="showCategory('bangles')">Bangles</button>
     <button onclick="showCategory('chains')">Chains</button>
     <button onclick="showCategory('gents-murki')">Gents Murki</button>
-    <button onclick="showCategory('ring-pairs')">Ring Ceremony Pairs</button>
+    <button onclick="showCategory('ring-pairs')">Ring Pairs</button>
+    <a href="https://wa.me/919466218122?text=Hello%20M.S.%20Jewellers%2C%20please%20send%20me%20the%20latest%20designs." target="_blank" style="text-align:center;padding:15px 10px;border-radius:13px;border:1px solid #1f4d3a;background:#0d1f18;color:#fff;text-decoration:none;font-weight:700;font-size:13px;text-transform:uppercase;">💬 Designs on WhatsApp</a>
   </div>
 </section>
 
 <section class="products"></section>
 
-<section>
+<section id="services">
   <h2>Our Services</h2>
-  <p class="services">
-    ✔ Gold Jewellery<br>
-    ✔ Diamond Jewellery<br>
-    ✔ Silver Jewellery<br>
-    ✔ Bridal Jewellery<br>
-    ✔ Custom Design Jewellery<br>
-    ✔ Jewellery Repair &amp; Exchange
-  </p>
+  <div class="card-grid">
+    <div class="card"><span>👑</span><h3>Gold Jewellery</h3><p>100% hallmarked gold jewellery in latest and traditional designs.</p></div>
+    <div class="card"><span>💎</span><h3>Diamond Jewellery</h3><p>Premium diamond jewellery for every special occasion.</p></div>
+    <div class="card"><span>🥈</span><h3>Silver Jewellery</h3><p>Pure silver jewellery with beautiful finishing.</p></div>
+    <div class="card"><span>👰</span><h3>Bridal Jewellery</h3><p>Complete bridal sets crafted for your big day.</p></div>
+    <div class="card"><span>✏️</span><h3>Custom Design</h3><p>Your design, our craftsmanship. Jewellery made as per your choice.</p></div>
+    <div class="card"><span>🔧</span><h3>Repair & Exchange</h3><p>Jewellery repair and old jewellery exchange facility available.</p></div>
+  </div>
 </section>
 
 <section>
   <h2>Why Choose Us</h2>
-  <p class="why">
-    ✔ 100% Hallmarked Jewellery<br>
-    ✔ Trusted by Hundreds of Customers<br>
-    ✔ Best Price Guarantee<br>
-    ✔ Beautiful Designs<br>
-    ✔ Honest and Transparent Dealing
-  </p>
+  <p class="about">✔ 100% Hallmarked Jewellery<br>✔ Trusted by Hundreds of Customers<br>✔ Best Price Guarantee<br>✔ Beautiful Designs<br>✔ Honest and Transparent Dealing</p>
+</section>
+
+<section id="reviews">
+  <h2>Customer Reviews</h2>
+  <div class="card-grid">
+    <div class="card"><div class="stars">★★★★★</div><p style="margin-top:10px;">"Best jewellery shop. Pure gold and very honest dealing."</p><h3>- Happy Customer</h3></div>
+    <div class="card"><div class="stars">★★★★★</div><p style="margin-top:10px;">"Beautiful designs and best price. Highly recommended."</p><h3>- Happy Customer</h3></div>
+    <div class="card"><div class="stars">★★★★★</div><p style="margin-top:10px;">"Trusted family jeweller. Very good service."</p><h3>- Happy Customer</h3></div>
+  </div>
+</section>
+
+<section>
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>Is your gold jewellery hallmarked?</summary><p>Yes, we provide 100% hallmarked gold jewellery.</p></details>
+  <details><summary>Do you make custom design jewellery?</summary><p>Yes, custom design jewellery is available as per your choice.</p></details>
+  <details><summary>Can I see designs on WhatsApp?</summary><p>Yes, click on the WhatsApp button and we will send you the latest designs.</p></details>
+  <details><summary>Do you accept old jewellery exchange?</summary><p>Yes, jewellery repair and exchange facility is available at our shop.</p></details>
 </section>
 
 <section>
   <h2>📍 Our Location</h2>
-  <a href="https://www.google.com/maps?q=30.000972,76.730472" target="_blank"
-     style="display:inline-block; margin-top:15px; padding:11px 20px; background:linear-gradient(110deg,#D4AF37,#F5D77A); color:#090909; text-decoration:none; border-radius:8px; font-weight:700; letter-spacing:.5px;">
-    📍 View Exact Location on Google Maps
-  </a>
-  <h3 style="color:#F5D77A; letter-spacing:1px;">🕒 Opening Hours</h3>
-  <p>Monday: 10:30 AM – 4:40 PM</p>
-  <p>Tuesday: 10:30 AM – 4:40 PM</p>
-  <p>Wednesday: 10:30 AM – 4:40 PM</p>
-  <p>Thursday: 10:30 AM – 4:40 PM</p>
-  <p>Friday: 10:30 AM – 4:40 PM</p>
-  <p>Saturday: 10:30 AM – 4:40 PM</p>
-  <p>Sunday: Closed</p>
+  <a href="https://www.google.com/maps?q=30.000972,76.730472" target="_blank" style="display:inline-block;margin:10px 8px 10px 0;padding:11px 20px;background:linear-gradient(110deg,#D4AF37,#F5D77A);color:#090909;text-decoration:none;border-radius:8px;font-weight:700;">📍 View on Google Maps</a>
+  <a href="https://wa.me/919466218122?text=Hello%20M.S.%20Jewellers%2C%20I%20want%20information%20about%20jewellery." target="_blank" style="display:inline-block;padding:11px 20px;background:#111;color:#fff;border:1px solid #1f4d3a;text-decoration:none;border-radius:8px;font-weight:700;">💬 Chat on WhatsApp</a>
+  <h3 style="color:#F5D77A;">🕒 Opening Hours</h3>
+  <p>Monday: 10:30 AM – 4:40 PM</p><p>Tuesday: 10:30 AM – 4:40 PM</p><p>Wednesday: 10:30 AM – 4:40 PM</p><p>Thursday: 10:30 AM – 4:40 PM</p><p>Friday: 10:30 AM – 4:40 PM</p><p>Saturday: 10:30 AM – 4:40 PM</p><p>Sunday: Closed</p>
 </section>
 
-<section class="contact">
-  <h2 style="margin-bottom:20px;">Contact Us</h2>
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
   <p><strong>Director:</strong> Sandeep Verma Laththas</p>
   <p><strong>Shop Name:</strong> M.S. JEWELLERS</p>
   <p><strong>Business Handle:</strong> M.S. Jewellers</p>
   <p><strong>Phone:</strong> <a href="tel:9466218122">9466218122</a></p>
-  <p style="margin-top:15px; font-size:14px; color:#A3A3A3;">For any jewellery enquiry, call us anytime between 10:00AM-7:00PM</p>
+  <!-- Welcome wali line ab WhatsApp message ke andar hai -->
+  <a class="whatsapp-btn" href="https://wa.me/919466218122?text=Welcome%20to%20M.S.%20Jewellers%2C%20how%20can%20we%20help%20you%3F" target="_blank">💬 WhatsApp</a>
+  <p style="font-size:14px;color:#aaa;margin-top:16px;">For any jewellery enquiry, call us anytime between 10:00AM-7:00PM</p>
 </section>
 
-<!-- Image Viewer - PREMIUM ANIMATION -->
-<div id="imgViewer">
-  <span class="closeHint">✕</span>
-  <img id="fullImg" src="" alt="Jewellery Design - M.S. Jewellers">
-  <div class="tapHint">Tap anywhere to close ✕</div>
+<div id="sharePopup" onclick="if(event.target===this)closeShare()">
+  <div class="share-box">
+    <h3>Share Website</h3>
+    <div class="share-grid">
+      <a id="shareWhatsapp" target="_blank">💬 WhatsApp</a>
+      <a id="shareFacebook" target="_blank">📘 Facebook</a>
+      <button onclick="shareInstagram()">📸 Instagram</button>
+      <button onclick="shareOther()">🔗 Other</button>
+    </div>
+    <button class="share-close" onclick="closeShare()">Close</button>
+  </div>
 </div>
 
-<!-- Call Box -->
-<div id="callBox">
-  <a href="tel:9466218122">📞 Call Now</a>
-</div>
-
-<footer>
-  © 2026 M.S. Jewellers | All Rights Reserved
-  <p style="margin-top:10px; font-size:13px; color:#777;">Business Handle: M.S. Jewellers</p>
-</footer>
+<div id="imgViewer"><span class="closeHint">✕</span><img id="fullImg" src="" alt="Jewellery Design - M.S. Jewellers"><div class="tapHint">Tap anywhere to close ✕</div></div>
+<div id="callBox"><a href="tel:9466218122">📞 Call Now</a></div>
+<a id="whatsappBox" href="https://wa.me/919466218122?text=Hello%20M.S.%20Jewellers%2C%20I%20want%20information%20about%20jewellery." target="_blank">💬</a>
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<footer>© 2026 M.S. Jewellers | All Rights Reserved<p style="color:#777;">Business Handle: M.S. Jewellers</p></footer>
 
 <script>
-window.onload = function() {
-  document.getElementById("mapSidePopup").style.right = "0";
-};
-function closeSidePopup() {
-  document.getElementById("mapSidePopup").style.right = "-280px";
+window.onload=function(){setTimeout(()=>{document.getElementById("mapSidePopup").style.right="0";},600);};
+function closeSidePopup(){document.getElementById("mapSidePopup").style.right="-200px";}
+window.onscroll=function(){document.getElementById("topBtn").style.display=window.scrollY>500?"block":"none";};
+function openShare(){
+  const url=encodeURIComponent(window.location.href);
+  const text=encodeURIComponent("M.S. Jewellers - Gold, Diamond & Silver Jewellery");
+  document.getElementById("shareWhatsapp").href="https://wa.me/?text="+text+"%20"+url;
+  document.getElementById("shareFacebook").href="https://www.facebook.com/sharer/sharer.php?u="+url;
+  document.getElementById("sharePopup").classList.add("show");
 }
-
-const productsData = {
-  "gents-ring": ["images/jewel12.jpg","images/gr1.jpg","images/gr2.jpg","images/gr26.jpg","images/gr27.jpg","images/gr28.jpg","images/gr29.jpg","images/gr3.jpg","images/gr4.jpg","images/gr5.jpg","images/gr6.jpg","images/gr7.jpg","images/gr12.jpg","images/gr11.jpg","images/gr10.jpg","images/gr9.jpg","images/gr8.jpg","images/gr13.jpg","images/gr14.jpg","images/gr15.jpg","images/gr16.jpg","images/gr17.jpg","images/gr18.jpg","images/gr19.jpg","images/gr20.jpg","images/gr21.jpg","images/gr22.jpg","images/gr23.jpg","images/gr24.jpg","images/gr25.jpg","images/gr30.jpg","images/gr31.jpg","images/gr32.jpg","images/gr33.jpg","images/gr34.jpg"],
-  "ladies-ring": ["images/jewel17.jpg","images/ring1.jpg","images/ring2.jpg","images/ring3.jpg","images/ring4.jpg","images/ring5.jpg","images/ring6.jpg","images/ring7.jpg","images/ring8.jpg","images/ring9.jpg","images/ring10.jpg","images/ring11.jpg","images/ring12.jpg","images/ring13.jpg","images/ring14.jpg","images/ring15.jpg","images/ring16.jpg","images/ring17.jpg","images/ring18.jpg","images/ring19.jpg","images/ring20.jpg","images/ring21.jpg","images/ring22.jpg","images/ring23.jpg","images/ring24.jpg","images/ring25.jpg","images/ring26.jpg","images/ring28.jpg","images/ring29.jpg"],
-  "necklace": ["images/jewel1.jpg","images/jewel3.jpg","images/jewel4.jpg"],
-  "tops": ["images/jewel2.jpg","images/jewel5.jpg","images/Tops1.jpg","images/tops2.jpg","images/tops3.jpg","images/tops4.jpg","images/tops5.jpg","images/tops6.jpg","images/tops7.jpg","images/tops8.jpg","images/tops9.jpg","images/tops10.jpg","images/tops11.jpg","images/tops12.jpg","images/tops13.jpg","images/tops14.jpg"],
-  "gents-kada": ["images/jewel13.jpg","images/jewel14.jpg","images/kada1.jpg","images/kada14.jpg","images/kada2.jpg","images/kada3.jpg","images/kada4.jpg","images/kada5.jpg","images/kada6.jpg","images/kada7.jpg","images/kada8.jpg","images/kada9.jpg","images/kada10.jpg","images/kada11.jpg","images/kada12.jpg","images/kada13.jpg"],
-  "bangles": ["images/jewel15.jpg","images/bangles1.jpg","images/bangles2.jpg","images/bangles3.jpg","images/bangles4.jpg","images/bangles5.jpg","images/bangles6.jpg","images/bangles7.jpg","images/bangles8.jpg","images/bangles9.jpg","images/bangles10.jpg","images/bangles11.jpg","images/bangles12.jpg","images/bangles13.jpg","images/bangles14.jpg"],
-  "chains": ["images/jewel16.jpg","images/chain1.jpg","images/chain2.jpg","images/chain3.jpg","images/chain4.jpg","images/chain5.jpg","images/chain6.jpg","images/chain7.jpg","images/chain8.jpg","images/chain9.jpg","images/chain10.jpg","images/chain11.jpg","images/chain12.jpg","images/chain13.jpg","images/chain14.jpg","images/chain15.jpg","images/chain16.jpg","images/chain17.jpg"],
-  "gents-murki": ["images/jewel6.jpg","images/jewel9.jpg","images/jewel10.jpg"],
-  "ring-pairs": ["images/jewel11.jpg","images/pairs1.jpg","images/pairs2.jpg","images/pairs3.jpg","images/pairs4.jpg","images/pairs5.jpg","images/pairs6.jpg","images/pairs7.jpg","images/pairs8.jpg","images/pairs9.jpg","images/pairs10.jpg","images/pairs11.jpg","images/pairs12.jpg","images/pairs13.jpg"]
+function closeShare(){document.getElementById("sharePopup").classList.remove("show");}
+function shareInstagram(){navigator.clipboard.writeText(window.location.href);alert("Website link copied! Instagram par paste karke share kar do.");window.open("https://www.instagram.com/","_blank");}
+function shareOther(){
+  if(navigator.share){navigator.share({title:"M.S. Jewellers",text:"M.S. Jewellers - Gold, Diamond & Silver Jewellery",url:window.location.href});}
+  else{navigator.clipboard.writeText(window.location.href);alert("Website link copied!");}
+}
+const productsData={
+  "gents-ring":["images/jewel12.jpg","images/gr1.jpg","images/gr2.jpg","images/gr26.jpg","images/gr27.jpg","images/gr28.jpg","images/gr29.jpg","images/gr3.jpg","images/gr4.jpg","images/gr5.jpg","images/gr6.jpg","images/gr7.jpg","images/gr12.jpg","images/gr11.jpg","images/gr10.jpg","images/gr9.jpg","images/gr8.jpg","images/gr13.jpg","images/gr14.jpg","images/gr15.jpg","images/gr16.jpg","images/gr17.jpg","images/gr18.jpg","images/gr19.jpg","images/gr20.jpg","images/gr21.jpg","images/gr22.jpg","images/gr23.jpg","images/gr24.jpg","images/gr25.jpg","images/gr30.jpg","images/gr31.jpg","images/gr32.jpg","images/gr33.jpg","images/gr34.jpg"],
+  "ladies-ring":["images/jewel17.jpg","images/ring1.jpg","images/ring2.jpg","images/ring3.jpg","images/ring4.jpg","images/ring5.jpg","images/ring6.jpg","images/ring7.jpg","images/ring8.jpg","images/ring9.jpg","images/ring10.jpg","images/ring11.jpg","images/ring12.jpg","images/ring13.jpg","images/ring14.jpg","images/ring15.jpg","images/ring16.jpg","images/ring17.jpg","images/ring18.jpg","images/ring19.jpg","images/ring20.jpg","images/ring21.jpg","images/ring22.jpg","images/ring23.jpg","images/ring24.jpg","images/ring25.jpg","images/ring26.jpg","images/ring28.jpg","images/ring29.jpg"],
+  "necklace":["images/jewel1.jpg","images/jewel3.jpg","images/jewel4.jpg"],
+  "tops":["images/jewel2.jpg","images/jewel5.jpg","images/Tops1.jpg","images/tops2.jpg","images/tops3.jpg","images/tops4.jpg","images/tops5.jpg","images/tops6.jpg","images/tops7.jpg","images/tops8.jpg","images/tops9.jpg","images/tops10.jpg","images/tops11.jpg","images/tops12.jpg","images/tops13.jpg","images/tops14.jpg"],
+  "gents-kada":["images/jewel13.jpg","images/jewel14.jpg","images/kada1.jpg","images/kada14.jpg","images/kada2.jpg","images/kada3.jpg","images/kada4.jpg","images/kada5.jpg","images/kada6.jpg","images/kada7.jpg","images/kada8.jpg","images/kada9.jpg","images/kada10.jpg","images/kada11.jpg","images/kada12.jpg","images/kada13.jpg"],
+  "bangles":["images/jewel15.jpg","images/bangles1.jpg","images/bangles2.jpg","images/bangles3.jpg","images/bangles4.jpg","images/bangles5.jpg","images/bangles6.jpg","images/bangles7.jpg","images/bangles8.jpg","images/bangles9.jpg","images/bangles10.jpg","images/bangles11.jpg","images/bangles12.jpg","images/bangles13.jpg","images/bangles14.jpg"],
+  "chains":["images/jewel16.jpg","images/chain1.jpg","images/chain2.jpg","images/chain3.jpg","images/chain4.jpg","images/chain5.jpg","images/chain6.jpg","images/chain7.jpg","images/chain8.jpg","images/chain9.jpg","images/chain10.jpg","images/chain11.jpg","images/chain12.jpg","images/chain13.jpg","images/chain14.jpg","images/chain15.jpg","images/chain16.jpg","images/chain17.jpg"],
+  "gents-murki":["images/jewel6.jpg","images/jewel9.jpg","images/jewel10.jpg"],
+  "ring-pairs":["images/jewel11.jpg","images/pairs1.jpg","images/pairs2.jpg","images/pairs3.jpg","images/pairs4.jpg","images/pairs5.jpg","images/pairs6.jpg","images/pairs7.jpg","images/pairs8.jpg","images/pairs9.jpg","images/pairs10.jpg","images/pairs11.jpg","images/pairs12.jpg","images/pairs13.jpg"]
 };
-
-const productsContainer = document.querySelector('.products');
-const viewer = document.getElementById("imgViewer");
-const fullImg = document.getElementById("fullImg");
-
+const productsContainer=document.querySelector('.products');
+const viewer=document.getElementById("imgViewer");
+const fullImg=document.getElementById("fullImg");
 function showCategory(cat){
-  productsContainer.innerHTML = '';
-  productsContainer.classList.add('show');
-  productsData[cat].forEach((src, i)=>{
-    const img = document.createElement('img');
-    img.src = src;
-    img.alt = cat + " - M.S. Jewellers";
-    img.style.animation = `fadeUp .5s ${i*0.03}s ease both`;
-    img.onclick = function(){
-      fullImg.src = this.src;
-      viewer.classList.remove('closing');
-      viewer.classList.add('show');
-      // animation restart ke liye
-      fullImg.style.animation = 'none';
-      void fullImg.offsetWidth;
-      fullImg.style.animation = '';
-    };
+  productsContainer.innerHTML='';productsContainer.classList.add('show');
+  productsData[cat].forEach((src,i)=>{
+    const img=document.createElement('img');img.src=src;img.loading="lazy";img.alt=cat+" - M.S. Jewellers";
+    img.style.animation=`fadeUp .5s ${i*0.03}s ease both`;
+    img.onclick=function(){fullImg.src=this.src;viewer.classList.remove('closing');viewer.classList.add('show');};
     productsContainer.appendChild(img);
   });
-  // Collection pe scroll karo
-  productsContainer.scrollIntoView({behavior:'smooth', block:'nearest'});
+  productsContainer.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
-
-function closeViewer(){
-  viewer.classList.add('closing');
-  setTimeout(()=>{
-    viewer.classList.remove('show','closing');
-  }, 280);
-}
-viewer.onclick = closeViewer;
+viewer.onclick=function(){viewer.classList.add('closing');setTimeout(()=>viewer.classList.remove('show','closing'),280);};
 </script>
-
 </body>
 </html>
